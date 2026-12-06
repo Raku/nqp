@@ -2,6 +2,7 @@ role QAST::Children {
     has @!children is positional_delegate;
 
     method list()          { @!children }
+    method elems()         { nqp::elems(@!children) }
     method pop()           { nqp::pop(@!children) }
     method push($value)    { nqp::push(@!children, $value) }
     method shift()         { nqp::shift(@!children) }

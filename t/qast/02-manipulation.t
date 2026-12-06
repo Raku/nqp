@@ -4,7 +4,7 @@ plan(11);
     ok(nqp::elems($node.list) == 0,"QAST::Stmts start with 0 children");
     $node.push(2);
     $node.push(3);
-    ok(nqp::elems($node.list) == 2,"QAST::Stmts.push adds elements");
+    ok($node.elems == 2,"QAST::Stmts.push adds elements");
     ok($node.list[0] == 2,"first element is correct after QAST::Stmts.pushes");
     ok($node.list[1] == 3,"second element is correct after QAST::Stmts.pushes");
     $node.unshift(1);
